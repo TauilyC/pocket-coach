@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formação NeuroPrime</title>
+<meta name="description" content="Formação em Neurociências do Comportamento e da Cognição do Portal NeuroPrime. 3 trilhas, 35 disciplinas, 2 docentes doutores. Explore a grade, experimente microaulas e escolha seu ritmo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Albert+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Direção: prancha de atlas anatômico. Tinta marinho, linha dourada, papel frio. Seções alternam tinta e papel; a grade e o laboratório são o núcleo interativo. */
+:root{--ink:#0B1830;--ink2:#14284A;--paper:#EFF2F6;--card:#FFFFFF;--tx:#14213A;--mut:#56627A;--line:#D3D9E3;--gold:#E3B95A;--goldd:#8A6411;--ok:#17805C;--bad:#B3402B;
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--tx);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,3.6vw,3rem)}h3{font-size:1.5rem}p{margin:0}
+a{color:inherit}img,svg,canvas{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.sec{padding:92px 0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.eyebrow{font:500 .75rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--goldd);margin-bottom:16px}
+.on-ink .eyebrow,.eyebrow.gold{color:var(--gold)}
+.lead{font-size:1.2rem;color:var(--mut);max-width:62ch;margin-top:18px}
+.on-ink .lead{color:#B9C4DA}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 1rem/1 var(--sans);padding:16px 24px;border-radius:4px;border:1.5px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s,color .15s,border-color .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.gold{background:var(--gold);color:var(--ink)}.btn.gold:hover{background:#F0CB75;transform:translateY(-1px)}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:var(--ink2);transform:translateY(-1px)}
+.btn.ghost{border-color:currentColor;color:inherit;background:transparent}.btn.ghost:hover{background:rgba(127,140,170,.16)}
+.btn.sm{padding:11px 16px;font-size:.9rem}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (max-width:700px){.sec{padding:64px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></symbol>
+<symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.5 7.5a6 6 0 000 9M16.5 7.5a6 6 0 010 9M4.5 4.5a10 10 0 000 15M19.5 4.5a10 10 0 010 15"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="i-case" viewBox="0 0 24 24"><path d="M4 8h16v12H4zM9 8V5h6v3M4 13h16"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></symbol>
+<symbol id="i-group" viewBox="0 0 24 24"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 15c3 0 6 1.7 6 5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<!-- NAV -->
+<style>
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,24,48,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(227,185,90,.18);color:#fff}
+.nav-in{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:500 1.2rem/1 var(--serif);text-decoration:none;white-space:nowrap}
+.brand svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.brand sup{font-size:.6em;color:var(--gold)}
+.nav-links{display:flex;gap:22px;margin-left:auto;font-size:.92rem}
+.nav-links a{text-decoration:none;color:#C5CFE3;padding:6px 0;border-bottom:1px solid transparent}
+.nav-links a:hover{color:#fff;border-color:var(--gold)}
+@media (max-width:980px){.nav-links{display:none}.nav .btn{margin-left:auto}}
+@media (max-width:420px){.brand{font-size:1.05rem}.nav .btn{padding:10px 12px;font-size:.82rem}}
+</style>
+<nav class="nav" aria-label="Principal"><div class="wrap nav-in">
+  <a class="brand" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="4"/><path d="M16 12V4M13 13L7 8M19 13l6-5M12 17l-8 3M20 17l8 3M14 19l-3 9M18 19l3 9"/></svg>Portal NeuroPrime<sup>®</sup></a>
+  <div class="nav-links"><a href="#caminho">Ponto de partida</a><a href="#laboratorio">Laboratório</a><a href="#presente">Atlas 3D grátis</a><a href="#grade">Grade</a><a href="#trilhas">Trilhas</a><a href="#docentes">Docentes</a><a href="#duvidas">Dúvidas</a></div>
+  <a class="btn sm gold" href="#acesso">Formas de acesso</a>
+</div></nav>
+
+<!-- HERO -->
+<style>
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:84px 0 72px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(11,24,48,.88) 34%,rgba(11,24,48,0) 72%);pointer-events:none}
+.hero-in{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:300;max-width:15ch;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:300}
+.hero .lead{color:#C5CFE3;max-width:52ch}
+.hero .eyebrow{color:var(--gold);max-width:44ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.stats{display:flex;flex-wrap:wrap;gap:0;margin:56px 0 0;padding:0;border-top:1px solid rgba(227,185,90,.3)}
+.stats div{padding:18px 32px 0 0;margin-right:32px}
+.stats dt{font:300 clamp(2rem,3.6vw,2.9rem)/1 var(--serif);color:var(--gold);font-variant-numeric:tabular-nums}
+.stats dd{margin:6px 0 0;font:400 .78rem/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#9FADC9;max-width:15ch}
+.hero-note{margin-top:34px;font-size:.92rem;color:#9FADC9;max-width:60ch}
+@media (max-width:760px){.hero{padding:56px 0 52px}.hero::after{background:linear-gradient(180deg,rgba(11,24,48,.55),rgba(11,24,48,.9))}.hero canvas{opacity:.6}.stats div{padding-right:0;margin-right:26px}}
+</style>
+<header class="hero on-ink" id="inicio">
+  <canvas id="neuro" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <p class="eyebrow">Formação em Neurociências do Comportamento e da Cognição · EAD</p>
+    <h1>Entenda o cérebro com a <em>profundidade</em> que a sua prática pede.</h1>
+    <p class="lead">Três trilhas, 35 disciplinas e dois docentes doutores para quem atua em saúde, educação e gestão. Você estuda no seu ritmo, com base científica e olhar crítico.</p>
+    <div class="cta-row">
+      <a class="btn gold" href="#caminho">Descobrir meu ponto de partida <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <a class="btn ghost" href="#laboratorio">Experimentar uma microaula</a>
+    </div>
+    <dl class="stats">
+      <div><dt>380h</dt><dd>Trilha Científica</dd></div>
+      <div><dt>8</dt><dd>módulos progressivos</dd></div>
+      <div><dt>35</dt><dd>disciplinas</dd></div>
+      <div><dt>900+</dt><dd>páginas de material</dd></div>
+      <div><dt>2</dt><dd>docentes doutores</dd></div>
+    </dl>
+    <p class="hero-note">Curso livre de atualização profissional, com certificação própria do Portal NeuroPrime®. Realizado pelo Instituto You.</p>
+  </div>
+</header>
+
+<!-- COMBINADO -->
+<style>
+.pact{background:var(--paper)}
+.pact-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:start}
+.pact ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pact li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
+.pact li:last-child{border-bottom:1px solid var(--line)}
+.pact li svg{width:26px;height:26px;color:var(--goldd);margin-top:3px}
+.pact h3{font-size:1.3rem;margin-bottom:6px}
+.pact li p{color:var(--mut)}
+@media (max-width:860px){.pact-grid{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="sec pact" id="combinado"><div class="wrap pact-grid">
+  <div><p class="eyebrow">Nosso combinado</p><h2>Você decide com informação, no seu tempo.</h2><p class="lead">Esta página existe para você conhecer a formação por dentro antes de qualquer compra.</p></div>
+  <ul>
+    <li><svg class="ic"><use href="#i-play"/></svg><div><h3>Você experimenta antes</h3><p>Há microaulas interativas, a grade completa com a descrição de cada disciplina e um planejador de ritmo. E o Atlas 3D do Encéfalo é um presente nosso, com ou sem matrícula.</p></div></li>
+    <li><svg class="ic"><use href="#i-check"/></svg><div><h3>Sem pressão artificial</h3><p>Nada de pop-up, contagem regressiva ou escassez inventada nesta página. Os dois formatos de acesso ficam na seção própria, com link direto.</p></div></li>
+    <li><svg class="ic"><use href="#i-file"/></svg><div><h3>Clareza sobre o que é</h3><p>É um curso livre de atualização profissional, com certificação própria. Não é graduação nem pós-graduação, e dizemos isso logo de início.</p></div></li>
+  </ul>
+</div></section>
+
+<!-- QUIZ -->
+<style>
+.band{background:#E6EBF2}
+.grid2{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+.plate{background:var(--card);border-top:4px solid var(--gold);border-radius:2px;padding:30px;box-shadow:0 1px 0 var(--line),0 24px 48px -28px rgba(11,24,48,.35);min-height:380px}
+.q-meta{display:flex;align-items:center;gap:14px;margin-bottom:18px;font:500 .75rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.q-dots{display:flex;gap:6px;flex:1}.q-dots i{height:3px;flex:1;background:var(--line)}.q-dots i.on{background:var(--goldd)}
+.plate h3{font-size:1.55rem;margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;width:100%;font:500 1rem/1.35 var(--sans);color:var(--tx);background:var(--paper);border:1.5px solid transparent;padding:15px 18px;border-radius:4px;cursor:pointer;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--goldd);background:#fff}
+.opt svg{width:18px;height:18px;opacity:.4}
+.q-back{margin-top:18px;background:none;border:0;color:var(--mut);font:500 .9rem var(--sans);cursor:pointer;padding:4px 0;text-decoration:underline}
+.res-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:10px}
+.res-list li{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:14px;background:var(--paper);border-radius:4px}
+.res-list b.num{font:400 1.6rem/1 var(--serif);color:var(--goldd);text-align:center}
+.res-list strong{display:block;font-weight:600;line-height:1.3}
+.res-list small{display:block;color:var(--mut);font-size:.88rem;line-height:1.4;margin-top:2px}
+.pill{font:500 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--gold);padding:5px 8px;border-radius:99px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.linkbtn{background:none;border:1.5px solid var(--line);border-radius:4px;padding:8px 12px;font:600 .85rem var(--sans);color:var(--tx);cursor:pointer;white-space:nowrap}
+.linkbtn:hover{border-color:var(--goldd)}
+.res-note{color:var(--mut);font-size:.98rem;margin-bottom:8px}.res-note b{color:var(--tx)}
+.res-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media (max-width:900px){.grid2{grid-template-columns:1fr;gap:30px}.plate{padding:22px 18px}.res-list li{grid-template-columns:34px 1fr}.res-list li .linkbtn{grid-column:2;justify-self:start}}
+</style>
+<section class="sec band" id="caminho"><div class="wrap grid2">
+  <div><p class="eyebrow">Ponto de partida</p><h2>Por onde começar, dado quem você é e o tempo que tem?</h2><p class="lead">Três perguntas e você recebe uma sugestão de módulos com uma estimativa de ritmo. As respostas ficam só neste navegador.</p></div>
+  <div class="plate" id="quiz" aria-live="polite"></div>
+</div></section>
+
+<!-- LABORATORIO -->
+<style>
+.lab{background:var(--ink2);color:#fff}
+.lab .lead{margin-bottom:34px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:0}
+.tabs button{font:600 .95rem var(--sans);color:#B9C4DA;background:none;border:0;border-bottom:3px solid transparent;padding:14px 18px;cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:#fff;border-color:var(--gold)}
+.tabs button:hover{color:#fff}
+.pane{background:var(--card);color:var(--tx);border-radius:0 0 6px 6px;padding:34px}
+.lab-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+.tag{font:500 .72rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--goldd);margin-bottom:12px}
+.lab-copy h3{margin-bottom:12px}.lab-copy p{color:var(--mut)}
+.lab-copy p+p{margin-top:12px}
+.stim{background:var(--ink);border-radius:6px;min-height:210px;display:grid;place-items:center;text-align:center;padding:20px;color:#fff}
+.stim .word{font:600 clamp(2.4rem,7vw,4rem)/1 var(--sans);letter-spacing:.04em}
+.stim .fix{font:300 3.4rem/1 var(--mono);color:#7886A6}
+.stim .digits{font:500 clamp(3rem,10vw,5rem)/1 var(--mono);color:var(--gold);letter-spacing:.08em}
+.stim p{color:#B9C4DA;max-width:34ch;margin:0 auto 18px}
+.answers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.answers button{font:600 .95rem var(--sans);padding:14px 6px;background:var(--paper);border:1.5px solid var(--line);border-radius:4px;color:var(--tx);cursor:pointer}
+.answers button kbd{display:block;font:400 .7rem var(--mono);color:var(--mut);margin-top:3px}
+.answers button:hover:not(:disabled){border-color:var(--goldd);background:#fff}
+.answers button:disabled{opacity:.45;cursor:default}
+.lab-res{margin-top:18px;padding:18px;background:var(--paper);border-radius:4px}
+.lab-res p{color:var(--mut);margin-top:12px;font-size:.98rem}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:150px 1fr 74px;gap:12px;align-items:center;font-size:.9rem}
+.bar i{display:block;height:12px;background:var(--goldd);border-radius:2px;transition:width .6s}
+.bar i.b2{background:var(--ink)}
+.bar b{font:500 .9rem var(--mono);text-align:right}
+.lab-res .linkbtn{margin-top:14px}
+.bb-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px}
+.bb-q{font:400 1.35rem/1.4 var(--serif);margin-bottom:16px}
+.span-form{display:flex;gap:10px;margin-top:12px}
+.span-form input{flex:1;min-width:0;font:500 1.4rem var(--mono);letter-spacing:.2em;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;background:#fff;color:var(--tx)}
+.good{color:var(--ok);font-weight:600}.warn{color:var(--bad);font-weight:600}
+@media (max-width:860px){.lab-grid{grid-template-columns:1fr;gap:24px}.pane{padding:22px 16px}.bar{grid-template-columns:1fr 70px}.bar i{grid-column:1/-1;order:3}.answers{grid-template-columns:repeat(2,1fr)}.bb-opts{grid-template-columns:1fr}}
+</style>
+<section class="sec lab on-ink" id="laboratorio"><div class="wrap">
+  <p class="eyebrow">Laboratório</p>
+  <h2>Três microaulas para sentir a neurociência, não só ler sobre ela.</h2>
+  <p class="lead">Cada uma leva menos de um minuto e conecta com um módulo real da formação. Os resultados não saem do seu navegador.</p>
+  <div class="tabs" role="tablist" aria-label="Microaulas">
+    <button role="tab" id="t-stroop" aria-selected="true" aria-controls="p-stroop">Atenção e controle</button>
+    <button role="tab" id="t-span" aria-selected="false" aria-controls="p-span">Memória de trabalho</button>
+    <button role="tab" id="t-bb" aria-selected="false" aria-controls="p-bb">Decisão e intuição</button>
+  </div>
+
+  <div class="pane" id="p-stroop" role="tabpanel" aria-labelledby="t-stroop"><div class="lab-grid">
+    <div class="lab-copy"><p class="tag">Módulo V · Funções executivas</p><h3>Teste de Stroop</h3>
+      <p>Toque na cor da tinta em que cada palavra aparece e ignore o que ela diz. São 8 palavras.</p>
+      <p>Ler é automático. Responder à cor exige segurar essa leitura. É o que se chama controle inibitório.</p></div>
+    <div>
+      <div class="stim" id="sStim"><div><p>Atalhos de teclado: 1 vermelho, 2 azul, 3 verde, 4 amarelo.</p><button class="btn gold" id="sStart" type="button">Começar</button></div></div>
+      <div class="answers" id="sAns">
+        <button type="button" data-c="0" disabled>Vermelho<kbd>1</kbd></button>
+        <button type="button" data-c="1" disabled>Azul<kbd>2</kbd></button>
+        <button type="button" data-c="2" disabled>Verde<kbd>3</kbd></button>
+        <button type="button" data-c="3" disabled>Amarelo<kbd>4</kbd></button>
+      </div>
+      <div class="lab-res" id="sRes" hidden></div>
+    </div>
+  </div></div>
+
+  <div class="pane" id="p-span" role="tabpanel" aria-labelledby="t-span" hidden><div class="lab-grid">
+    <div class="lab-copy"><p class="tag">Módulo V · Funções executivas</p><h3>Quantos dígitos você segura?</h3>
+      <p>Você verá uma sequência de dígitos, um de cada vez. Depois, digite a sequência na mesma ordem. A cada acerto ela ganha um dígito.</p>
+      <p>É uma medida simples de memória de trabalho, a que mantém informação viva enquanto você a usa.</p></div>
+    <div>
+      <div class="stim" id="dStim" aria-live="polite"><div><p>Comece com 3 dígitos. Vá em frente quando estiver com a atenção livre.</p><button class="btn gold" id="dStart" type="button">Começar</button></div></div>
+      <form class="span-form" id="dForm" hidden><label for="dIn" style="position:absolute;left:-9999px">Sequência de dígitos</label><input id="dIn" inputmode="numeric" autocomplete="off" pattern="[0-9]*" placeholder="Digite aqui"><button class="btn dark" type="submit">Conferir</button></form>
+      <div class="lab-res" id="dRes" hidden></div>
+    </div>
+  </div></div>
+
+  <div class="pane" id="p-bb" role="tabpanel" aria-labelledby="t-bb" hidden><div class="lab-grid">
+    <div class="lab-copy"><p class="tag">Módulo VIII · Economia comportamental</p><h3>Uma pergunta de dois segundos</h3>
+      <p>Responda pelo primeiro impulso e só depois confira o raciocínio. Não vale papel nem calculadora.</p>
+      <p>O objetivo não é acertar. É observar o que acontece entre a intuição e a conta.</p></div>
+    <div>
+      <p class="bb-q">Um bastão e uma bola custam R$ 1,10 juntos. O bastão custa R$ 1,00 a mais que a bola. Quanto custa a bola?</p>
+      <div class="bb-opts" id="bbOpts">
+        <button class="opt" type="button" data-v="10">R$ 0,10</button>
+        <button class="opt" type="button" data-v="5">R$ 0,05</button>
+        <button class="opt" type="button" data-v="15">R$ 0,15</button>
+        <button class="opt" type="button" data-v="1">R$ 0,01</button>
+      </div>
+      <div class="lab-res" id="bbRes" hidden></div>
+    </div>
+  </div></div>
+</div></section>
+
+<!-- PRESENTE: ATLAS 3D -->
+<style>
+.gift{background:#fff}
+.gift-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.gift-tag{display:inline-flex;align-items:center;gap:8px;font:500 .72rem var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--gold);padding:7px 12px;border-radius:99px;margin-bottom:18px}
+.gift-tag svg{width:16px;height:16px}
+.gift ul.gl{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px;color:var(--mut)}
+.gift ul.gl li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+.gift ul.gl svg{width:20px;height:20px;color:var(--ok);stroke-width:2.2;margin-top:3px}
+.gift .cta-row{margin-top:30px;align-items:center}
+.gift small.fine{display:block;margin-top:14px;color:var(--mut);font-size:.88rem;max-width:56ch}
+.atl{background:var(--ink);color:#fff;border-radius:2px;border-top:4px solid var(--gold);padding:26px;box-shadow:0 24px 48px -28px rgba(11,24,48,.6)}
+.atl-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:22px}
+.atl-tabs button{font:500 .8rem/1.25 var(--sans);color:#B9C4DA;background:rgba(255,255,255,.06);border:1.5px solid transparent;padding:12px 8px;border-radius:4px;cursor:pointer;text-align:left}
+.atl-tabs button b{display:block;font:400 .68rem var(--mono);letter-spacing:.1em;color:var(--gold);margin-bottom:4px}
+.atl-tabs button[aria-selected="true"]{background:rgba(227,185,90,.14);border-color:var(--gold);color:#fff}
+.atl-body h3{font-size:1.5rem;margin-bottom:10px}
+.atl-body p{color:#C5CFE3}
+.atl-body ul{margin:16px 0 0;padding-left:18px;color:#B9C4DA;font-size:.95rem;display:grid;gap:4px}
+.atl-body .linkbtn{margin-top:20px;background:none;color:#fff;border-color:rgba(255,255,255,.3)}
+.atl-body .linkbtn:hover{border-color:var(--gold)}
+@media (max-width:900px){.gift-grid{grid-template-columns:1fr;gap:30px}.atl{padding:20px 16px}.atl-tabs{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sec gift" id="presente"><div class="wrap gift-grid">
+  <div>
+    <span class="gift-tag"><svg class="ic"><use href="#i-check"/></svg>Presente, sem condição</span>
+    <h2>Leve o Atlas 3D do Encéfalo. É nosso presente, mesmo que você nunca se matricule.</h2>
+    <p class="lead">Quem estuda neurociência precisa ver as estruturas no espaço. Por isso liberamos o nosso atlas interativo, criado pelo Prof. Tauily, para você usar de graça.</p>
+    <ul class="gl">
+      <li><svg class="ic"><use href="#i-check"/></svg><span>Acesso gratuito com uma conta, sem cartão de crédito.</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span>Funciona no navegador, em computador, tablet e celular. Não há nada para instalar.</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span>Não depende de comprar a formação. Ele é seu para explorar.</span></li>
+    </ul>
+    <div class="cta-row"><a class="btn dark" href="https://www.atlas3dbrain.com.br/" target="_blank" rel="noopener">Criar conta grátis no Atlas 3D <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+    <small class="fine">Ferramenta educacional. Não serve para diagnóstico nem para decisões clínicas.</small>
+  </div>
+  <div class="atl">
+    <div class="atl-tabs" role="tablist" aria-label="Módulos do Atlas 3D" id="atlTabs"></div>
+    <div class="atl-body" id="atlBody" role="tabpanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- GRADE -->
+<style>
+.grade{background:var(--paper)}
+.search{display:flex;align-items:center;gap:12px;margin:30px 0 0;max-width:560px;background:#fff;border:1.5px solid var(--line);border-radius:4px;padding:0 16px}
+.search:focus-within{border-color:var(--goldd)}
+.search input{flex:1;min-width:0;border:0;outline:0;font:400 1rem var(--sans);padding:15px 0;background:none;color:var(--tx)}
+.search svg{width:20px;height:20px;color:var(--mut)}
+.search button{border:0;background:none;color:var(--mut);cursor:pointer;font:500 .85rem var(--sans);text-decoration:underline;display:none}
+.hbar{display:flex;gap:3px;margin:36px 0 8px;height:54px}
+.seg{min-width:0;border:0;background:var(--ink);color:var(--gold);font:400 1.05rem var(--serif);cursor:pointer;position:relative;transition:background .15s,transform .15s;padding:0}
+.seg:hover{background:var(--ink2)}
+.seg.on{background:var(--gold);color:var(--ink)}
+.seg.dim{opacity:.28}
+.seg.hit::after{content:"";position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:#5EE0C8}
+.hbar-cap{display:flex;justify-content:space-between;font:400 .72rem var(--mono);letter-spacing:.06em;color:var(--mut);text-transform:uppercase}
+.gr-main{display:grid;grid-template-columns:330px 1fr;gap:36px;margin-top:30px;align-items:start}
+.mlist{display:grid;gap:6px}
+.mbtn{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:center;text-align:left;background:#fff;border:1.5px solid transparent;border-left:4px solid var(--line);padding:13px 14px;border-radius:2px;cursor:pointer;font:500 .96rem/1.3 var(--sans);color:var(--tx)}
+.mbtn:hover{border-left-color:var(--goldd)}
+.mbtn.on{border-color:var(--ink);border-left:4px solid var(--gold);background:#fff;box-shadow:0 10px 24px -16px rgba(11,24,48,.5)}
+.mbtn .n{font:400 1.35rem var(--serif);color:var(--goldd)}
+.mbtn .h{font:500 .78rem var(--mono);color:var(--mut)}
+.mbtn.dim{opacity:.4}
+.gpanel{background:#fff;border-top:4px solid var(--gold);padding:30px;border-radius:2px;box-shadow:0 24px 48px -30px rgba(11,24,48,.4);min-height:300px}
+.gpanel h3{font-size:1.7rem}
+.gpanel .meta{font:500 .75rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--goldd);margin-bottom:10px}
+.gpanel .topics{color:var(--mut);margin:10px 0 22px}
+.disc{border-top:1px solid var(--line)}
+.disc:last-child{border-bottom:1px solid var(--line)}
+.disc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:15px 2px;font-weight:600}
+.disc summary::-webkit-details-marker{display:none}
+.disc summary::after{content:"+";font:300 1.5rem/1 var(--serif);color:var(--goldd);flex:none}
+.disc[open] summary::after{content:"–"}
+.disc p{padding:0 2px 18px;color:var(--mut);max-width:68ch}
+mark{background:rgba(227,185,90,.45);color:inherit;padding:0 1px;border-radius:2px}
+.empty{color:var(--mut);padding:18px 0}
+.gr-end{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--mut)}
+@media (max-width:900px){.gr-main{grid-template-columns:1fr;gap:20px}.mlist{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px;scroll-snap-type:x proximity}.mbtn{grid-template-columns:auto auto;flex:none;scroll-snap-align:start;min-width:0}.mbtn .t{display:none}.gpanel{padding:22px 16px}.hbar{height:46px}}
+</style>
+<section class="sec grade" id="grade"><div class="wrap">
+  <p class="eyebrow">Grade curricular</p>
+  <h2>Os 8 módulos da Trilha Científica, por dentro.</h2>
+  <p class="lead">380 horas e 35 disciplinas. Clique em um módulo para ver o que cada disciplina cobre, ou busque um tema que importa para você.</p>
+  <div class="search"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><label for="busca" style="position:absolute;left:-9999px">Buscar tema na grade</label><input id="busca" type="search" placeholder="Buscar tema: dopamina, sono, memória, TDAH…" autocomplete="off"><button type="button" id="buscaX">limpar</button></div>
+  <div class="hbar" id="hbar" role="group" aria-label="Peso de cada módulo na carga horária"></div>
+  <div class="hbar-cap"><span>Largura proporcional às horas</span><span>Total: 380h</span></div>
+  <div class="gr-main"><div class="mlist" id="mlist"></div><div class="gpanel" id="gpanel" aria-live="polite"></div></div>
+  <div class="gr-end"><span>Avaliação por módulo com nota mínima 7,0. Encontros síncronos ficam gravados.</span></div>
+</div></section>
+
+<!-- TRILHAS -->
+<style>
+.trilhas{background:#fff}
+.tri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.tri{padding:30px 28px 30px 0;position:relative}
+.tri+.tri{padding-left:28px;border-left:1px solid var(--line)}
+.tri .tag{margin-bottom:10px}
+.tri h3{margin-bottom:12px}
+.tri p{color:var(--mut)}
+.tri .fmt{margin-top:16px;font-size:.9rem;color:var(--tx)}
+.tri .fmt b{font:500 .72rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--goldd);display:block;margin-bottom:4px}
+.tri .badge{display:inline-block;margin-top:14px;font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--gold);padding:6px 10px;border-radius:99px}
+.how{margin-top:84px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.steps{display:grid;gap:4px}
+.stepb{display:grid;grid-template-columns:40px 1fr;gap:12px;text-align:left;background:none;border:0;border-left:3px solid var(--line);padding:14px 16px;cursor:pointer;font:600 1.02rem var(--sans);color:var(--mut);align-items:center}
+.stepb .n{font:400 1.4rem var(--serif);color:var(--mut)}
+.stepb[aria-selected="true"]{border-color:var(--gold);color:var(--tx);background:var(--paper)}
+.stepb[aria-selected="true"] .n{color:var(--goldd)}
+.stepd{background:var(--paper);padding:30px;border-radius:2px;min-height:210px;border-top:4px solid var(--gold)}
+.stepd h3{margin-bottom:12px}.stepd p{color:var(--mut)}
+.stepd .kpi{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+.stepd .kpi div{font:300 2rem/1 var(--serif)}.stepd .kpi small{display:block;font:400 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+.feat svg{color:var(--goldd);width:26px;height:26px;margin-top:2px}
+.feat b{display:block;font-weight:600}.feat span{color:var(--mut);font-size:.95rem;line-height:1.5}
+@media (max-width:900px){.tri-grid{grid-template-columns:1fr}.tri{padding:26px 0}.tri+.tri{padding-left:0;border-left:0;border-top:1px solid var(--line)}.how{grid-template-columns:1fr;gap:26px;margin-top:60px}.feats{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.feats{grid-template-columns:1fr}}
+</style>
+<section class="sec trilhas" id="trilhas"><div class="wrap">
+  <p class="eyebrow">Estrutura</p>
+  <h2>Primeiro a base. Depois a prática. E o cuidado com você no meio do caminho.</h2>
+  <p class="lead">A formação reúne três trilhas complementares. O acesso inclui as três, sem custo adicional entre elas.</p>
+  <div class="tri-grid">
+    <article class="tri"><p class="tag">Núcleo científico · 380h+ · 8 módulos</p><h3>Trilha Científica</h3><p>Da história e da filosofia à neuroanatomia, neurobiologia, cognição, transtornos mentais e economia comportamental. É a fundação teórica e crítica de toda a formação.</p><p class="fmt"><b>Formatos</b>Videoaulas ao vivo e gravadas, áudios, e-books, mentorias e material didático autoral.</p></article>
+    <article class="tri"><p class="tag">Escalada de carreira · conteúdo contínuo</p><h3>Trilha Profissional</h3><p>Como aplicar a neurociência do comportamento na educação, na gestão, na saúde ou na psicologia aplicada, e construir autoridade e presença como especialista. Pensada para consultório, sala de aula ou empresa.</p><p class="fmt"><b>Formatos</b>Videoaulas ao vivo e gravadas, áudios, e-books e mentorias ao vivo.</p></article>
+    <article class="tri"><p class="tag">Incluído no acesso</p><h3>Programa Resiliente®</h3><p>Trilha de autodesenvolvimento. Foco e produtividade, saúde emocional e performance sustentável, com base em ciência. Antes de ensinar, atender ou liderar, cuidar de si.</p><p class="fmt"><b>Formatos</b>Videoaulas, áudios e e-books liberados na plataforma.</p><span class="badge">Bônus exclusivo</span></article>
+  </div>
+
+  <div class="how">
+    <div><p class="eyebrow">Como é estudar aqui</p><h2 style="font-size:clamp(1.7rem,3vw,2.4rem)">Autonomia com os professores por perto.</h2>
+      <div class="steps" role="tablist" aria-label="Etapas da jornada" id="steps" style="margin-top:26px"></div></div>
+    <div class="stepd" id="stepd" role="tabpanel" aria-live="polite"></div>
+  </div>
+
+  <div class="feats">
+    <div class="feat"><svg class="ic"><use href="#i-play"/></svg><div><b>Videoaulas gravadas</b><span>Centenas de horas, disponíveis a qualquer hora.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-live"/></svg><div><b>Aulas e mentorias ao vivo</b><span>Encontros síncronos pelo Google Meet com os docentes.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-file"/></svg><div><b>Material em PDF</b><span>Apostilas exclusivas, artigos científicos e slides.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-phone"/></svg><div><b>App Android e iOS</b><span>Assista online ou offline, onde estiver.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-chat"/></svg><div><b>Fóruns e comunidade</b><span>WhatsApp para dúvidas e fóruns de discussão temática.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-case"/></svg><div><b>Estudos de caso</b><span>Casos clínicos e organizacionais ligando teoria e prática.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-book"/></svg><div><b>Clube do livro</b><span>Leituras comentadas com curadoria dos docentes.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-cap"/></svg><div><b>Certificações progressivas</b><span>Liberadas conforme a conclusão das trilhas.</span></div></div>
+    <div class="feat"><svg class="ic"><use href="#i-group"/></svg><div><b>Grupo de estudo</b><span>Encontros em Neurociências e Psicologia com colegas e professores.</span></div></div>
+  </div>
+</div></section>
+
+<!-- DOCENTES -->
+<style>
+.docs{background:var(--paper)}
+.prof-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.prof{background:#fff;padding:30px;border-radius:2px;display:grid;grid-template-columns:84px 1fr;gap:22px;border-top:4px solid var(--gold);box-shadow:0 24px 48px -32px rgba(11,24,48,.4)}
+.mono{width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font:300 2rem var(--serif)}
+.prof h3{font-size:1.4rem;margin-bottom:6px}
+.prof .role{font:500 .72rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--goldd)}
+.prof p{color:var(--mut);margin-top:10px;font-size:.98rem}
+.prof .lnks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.prof .lnks a{font:600 .85rem var(--sans);text-decoration:none;border:1.5px solid var(--line);padding:8px 12px;border-radius:4px}
+.prof .lnks a:hover{border-color:var(--goldd)}
+@media (max-width:860px){.prof-grid{grid-template-columns:1fr}.prof{grid-template-columns:1fr;gap:16px;padding:24px 20px}}
+</style>
+<section class="sec docs" id="docentes"><div class="wrap">
+  <p class="eyebrow">Corpo docente</p>
+  <h2>Quem conduz a Trilha Científica.</h2>
+  <p class="lead">Dois docentes doutores, com currículos Lattes ativos e atuação em pesquisa e prática profissional em Psicologia e Biologia.</p>
+  <div class="prof-grid">
+    <article class="prof"><div class="mono" aria-hidden="true">TT</div><div>
+      <p class="role">Doutor · Coordenador acadêmico</p><h3>Prof. Dr. Tauily Claussen D'Escragnolle Taunay</h3>
+      <p>Psicólogo. Atua em neurociências da cognição e do comportamento, psicometria e saúde mental, e é autor do livro Neuropsicofisiologia.</p>
+      <div class="lnks"><a href="https://lattes.cnpq.br/2693304159419101" target="_blank" rel="noopener">Currículo Lattes</a><a href="https://www.instagram.com/tauilytaunay" target="_blank" rel="noopener">@tauilytaunay</a></div></div></article>
+    <article class="prof"><div class="mono" aria-hidden="true">YE</div><div>
+      <p class="role">Doutor · Diretor executivo</p><h3>Prof. Dr. Ygor Raphael Gomes Eloy</h3>
+      <p>Biólogo. Diretor executivo do Instituto You, responsável pela formação que dá base ao Portal NeuroPrime®.</p>
+      <div class="lnks"><a href="https://lattes.cnpq.br/3963721542118107" target="_blank" rel="noopener">Currículo Lattes</a><a href="https://www.instagram.com/ygoreloy" target="_blank" rel="noopener">@ygoreloy</a></div></div></article>
+  </div>
+</div></section>
+
+<!-- ACESSO -->
+<style>
+.acc{background:var(--ink);color:#fff}
+.plan-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.planner{background:var(--card);color:var(--tx);border-radius:2px;border-top:4px solid var(--gold);padding:30px;margin-top:40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.planner h3{font-size:1.5rem;margin-bottom:10px}.planner p{color:var(--mut)}
+.slider-row{display:flex;align-items:baseline;justify-content:space-between;font:500 .8rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.slider-row output{font:300 2.2rem/1 var(--serif);color:var(--tx);text-transform:none;letter-spacing:0}
+input[type=range]{width:100%;accent-color:var(--goldd);height:32px;margin:0}
+.track{position:relative;height:14px;background:var(--paper);border-radius:2px;margin:18px 0 6px}
+.track i{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:2px;transition:width .35s}
+.track s{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--goldd);left:25%}
+.track-cap{position:relative;height:18px;font:400 .7rem var(--mono);letter-spacing:.05em;color:var(--mut);text-transform:uppercase}
+.track-cap span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.pmsg{margin-top:12px;font-size:1rem;color:var(--tx)}
+.pmsg small{display:block;color:var(--mut);font-size:.85rem;margin-top:6px}
+.plan{background:#fff;color:var(--tx);border-radius:2px;padding:30px;display:flex;flex-direction:column;position:relative;border-top:4px solid var(--line)}
+.plan.fit{border-top-color:var(--gold)}
+.plan .badge{position:absolute;top:-14px;right:20px;background:var(--gold);color:var(--ink);font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:99px;display:none}
+.plan.fit .badge{display:block}
+.plan h3{font-size:1.8rem;margin:2px 0 8px}
+.plan>p{color:var(--mut)}
+.plan ul{list-style:none;margin:22px 0;padding:0;display:grid;gap:12px;font-size:.98rem;flex:1}
+.plan li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+.plan li svg{width:20px;height:20px;color:var(--ok);margin-top:2px;stroke-width:2.2}
+.price{font:400 .95rem/1.5 var(--sans);color:var(--mut);padding:14px 0;border-top:1px solid var(--line);margin-bottom:16px}
+.price b{font:400 1.8rem/1.1 var(--serif);color:var(--tx);display:block}
+.plan .btn{justify-content:center;width:100%}
+.assure{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px;color:#B9C4DA;font-size:.95rem}
+.assure b{color:#fff;display:block;margin-bottom:4px}
+.assure a{color:var(--gold)}
+@media (max-width:900px){.plan-wrap,.assure{grid-template-columns:1fr}.planner{grid-template-columns:1fr;gap:22px;padding:24px 18px}}
+</style>
+<section class="sec acc on-ink" id="acesso"><div class="wrap">
+  <p class="eyebrow">Acesso</p>
+  <h2>Dois jeitos de começar. Escolha o que cabe na sua rotina.</h2>
+  <p class="lead">Os dois dão acesso à Formação NeuroPrime®. A diferença está no tempo: um ano de acesso ou acesso por toda a vida.</p>
+
+  <div class="planner">
+    <div><h3>Seu ritmo cabe em um ano?</h3><p>A Trilha Científica tem 380 horas. Ajuste quanto tempo você consegue dedicar por semana e veja uma estimativa simples.</p></div>
+    <div>
+      <div class="slider-row"><label for="ritmo">Horas por semana</label><output id="rH" for="ritmo">4</output></div>
+      <input id="ritmo" type="range" min="2" max="15" step="1" value="4">
+      <div class="track" aria-hidden="true"><i id="rFill"></i><s></s></div>
+      <div class="track-cap" aria-hidden="true"><span style="left:0;transform:none">0</span><span style="left:25%">1 ano de acesso</span><span style="left:100%;transform:translateX(-100%)">4 anos</span></div>
+      <p class="pmsg" id="rMsg"></p>
+    </div>
+  </div>
+
+  <div class="plan-wrap">
+    <article class="plan" id="planA"><span class="badge">Combina com seu ritmo</span>
+      <p class="tag">Acesso anual</p><h3>1 ano de acesso completo</h3><p>Ideal para quem quer estudar com foco e concluir dentro de um ciclo.</p>
+      <ul class="incl"></ul>
+      <div class="price" id="priceA">Valor e condições de pagamento aparecem no checkout, antes de você confirmar.</div>
+      <a class="btn dark" href="https://pay.hotmart.com/K95828667T" target="_blank" rel="noopener">Quero o acesso anual <svg class="ic"><use href="#i-arrow"/></svg></a></article>
+    <article class="plan" id="planV"><span class="badge">Combina com seu ritmo</span>
+      <p class="tag">Acesso vitalício</p><h3>Acesso por toda a vida</h3><p>Ideal para estudar sem relógio, no ritmo que a rotina permitir.</p>
+      <ul class="incl"></ul>
+      <div class="price" id="priceV">Valor e condições de pagamento aparecem no checkout, antes de você confirmar.</div>
+      <a class="btn dark" href="https://pay.hotmart.com/A98505608F" target="_blank" rel="noopener">Quero o acesso vitalício <svg class="ic"><use href="#i-arrow"/></svg></a></article>
+  </div>
+  <p style="margin-top:22px;color:#B9C4DA;font-size:.95rem">Lembrete: o <a href="#presente" style="color:var(--gold)">Atlas 3D do Encéfalo</a> continua gratuito, qualquer que seja a sua escolha aqui.</p>
+  <div class="assure">
+    <div><b>Garantia</b>Você pode testar a formação e, se não for para você, desistir dentro do prazo de garantia. O prazo e as formas de pagamento estão no checkout, processado pela Hotmart.</div>
+    <div><b>Prefere conversar antes?</b>Leia as dúvidas abaixo ou fale com os professores no Instagram: <a href="https://www.instagram.com/tauilytaunay" target="_blank" rel="noopener">@tauilytaunay</a> e <a href="https://www.instagram.com/ygoreloy" target="_blank" rel="noopener">@ygoreloy</a>.</div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<style>
+.faq{background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.qa{border-top:1px solid var(--line)}
+.qa:last-child{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 2px;font:400 1.3rem/1.3 var(--serif)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font:300 1.8rem/1 var(--serif);color:var(--goldd);flex:none}
+.qa[open] summary::after{content:"–"}
+.qa p{padding:0 2px 22px;color:var(--mut);max-width:64ch}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr;gap:26px}}
+</style>
+<section class="sec faq" id="duvidas"><div class="wrap faq-grid">
+  <div><p class="eyebrow">Dúvidas</p><h2>O que as pessoas costumam perguntar.</h2><p class="lead">Se a sua não estiver aqui, os professores respondem pelo Instagram.</p></div>
+  <div>
+    <details class="qa"><summary>A formação é uma pós-graduação?</summary><p>Não. É um curso livre de atualização profissional, com certificação própria emitida pelo Portal NeuroPrime®. Funciona como formação complementar, e não como diploma de graduação ou de pós-graduação.</p></details>
+    <details class="qa"><summary>Para quem a formação foi pensada?</summary><p>Para profissionais de saúde, educação e gestão. As trilhas foram desenhadas para levar você do zero ao aprofundamento, com uma base científica progressiva, e a Trilha Profissional ajuda a aplicar tudo em consultório, sala de aula ou empresa.</p></details>
+    <details class="qa"><summary>Como funcionam as avaliações e o certificado?</summary><p>Cada módulo da Trilha Científica termina com atividades individuais, como questionários, estudos de caso ou ensaios críticos. A nota mínima é 7,0. Quando há atividades ao vivo, a frequência mínima é 75%, e os encontros ficam gravados. Os certificados são liberados conforme a conclusão das trilhas, somando mais de 320 horas de certificações.</p></details>
+    <details class="qa"><summary>Posso estudar pelo celular e sem internet?</summary><p>Sim. Há aplicativo para Android e iOS, com acesso às aulas online e offline. A plataforma também funciona em computador, tablet e TV.</p></details>
+    <details class="qa"><summary>Como tiro dúvidas com os professores?</summary><p>Pelos fóruns da plataforma, pelas mentorias ao vivo e pela comunidade exclusiva NeuroPrime, que inclui um grupo de WhatsApp para tira-dúvidas.</p></details>
+    <details class="qa"><summary>Qual a diferença entre o acesso anual e o vitalício?</summary><p>O anual dá um ano de acesso completo às três trilhas. O vitalício dá acesso por toda a vida. Se o seu ritmo semanal for menor que cerca de 7 horas, a Trilha Científica pode levar mais de um ano. O planejador acima ajuda a fazer essa conta.</p></details>
+    <details class="qa"><summary>Novos conteúdos estão incluídos?</summary><p>Sim. O acesso inclui os cursos futuros da formação, sem custo adicional, e as trilhas Profissional e de Autodesenvolvimento recebem conteúdos liberados progressivamente.</p></details>
+    <details class="qa"><summary>Quem realiza a formação?</summary><p>O Instituto You, referência em educação em neurociência aplicada, por meio do Portal NeuroPrime®. CNPJ 27.764.700/0001-09.</p></details>
+  </div>
+</div></section>
+
+<!-- FOOTER -->
+<style>
+.foot{background:var(--ink);color:#B9C4DA;padding:56px 0 40px;font-size:.92rem}
+.foot-in{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
+.foot h4{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.foot a{display:block;text-decoration:none;padding:3px 0;color:#DCE3F0}.foot a:hover{color:var(--gold)}
+.foot .brand{font-size:1.3rem;color:#fff;margin-bottom:12px}
+.foot small{display:block;margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);color:#8B99B7;line-height:1.6}
+@media (max-width:760px){.foot-in{grid-template-columns:1fr}}
+</style>
+<footer class="foot"><div class="wrap">
+  <div class="foot-in">
+    <div><div class="brand" style="display:flex">Portal NeuroPrime<sup style="color:var(--gold);font-size:.6em">®</sup></div><p>Formação em Neurociências do Comportamento e da Cognição. Realizada pelo Instituto You, área de Ciências Humanas e Biológicas.</p></div>
+    <div><h4>Navegar</h4><a href="#caminho">Ponto de partida</a><a href="#laboratorio">Laboratório</a><a href="#grade">Grade curricular</a><a href="#acesso">Formas de acesso</a></div>
+    <div><h4>Contato</h4><a href="https://portalneuroprime.com.br/formacaoneuroprime/" target="_blank" rel="noopener">portalneuroprime.com.br</a><a href="https://www.instagram.com/tauilytaunay" target="_blank" rel="noopener">@tauilytaunay</a><a href="https://www.instagram.com/ygoreloy" target="_blank" rel="noopener">@ygoreloy</a></div>
+    <div><h4>Conheça também</h4><a href="https://www.atlas3dbrain.com.br/" target="_blank" rel="noopener">Atlas 3D do Encéfalo</a><a href="https://pocket-coach-daedca-pocket-coach.guaracloud.com/" target="_blank" rel="noopener">Rumo: autoconhecimento e autodesenvolvimento</a></div>
+  </div>
+  <small>Instituto You · CNPJ 27.764.700/0001-09. Curso livre de atualização profissional, com certificação própria do Portal NeuroPrime®. O conteúdo é educacional e não substitui avaliação ou acompanhamento por profissional de saúde. As microaulas deste site são demonstrações didáticas, não testes diagnósticos.</small>
+</div></footer>
+
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var norm=function(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()};
+
+/* ---------- DADOS ---------- */
+var MODS=[
+{n:'I',h:20,t:'Aspectos Históricos, Filosóficos e Metodológicos',tags:'História das neurociências · Filosofia · Métodos de pesquisa',why:'Base histórica e metodológica para ler pesquisa com critério',d:[
+['História das Neurociências','Análise crítica da evolução do pensamento sobre cérebro e mente desde a antiguidade até a neurociência moderna. Debates localizacionistas vs. holistas, emergência da neurociência crítica, antipsiquiatria e abordagens não reducionistas dos fenômenos mentais.'],
+['Filosofia das Neurociências','Principais questões epistemológicas e filosóficas, incluindo crítica ao reducionismo e à hegemonia do modelo biomédico. Problema da consciência, livre-arbítrio, neurociência crítica, enativismo e pluralismo metodológico.'],
+['Métodos de Pesquisa em Neurociências','Introdução aos métodos clássicos e contemporâneos em neurociência. Destaque para crítica epistemológica, limites éticos, pluralismo metodológico e desafios da pesquisa com sujeitos vulneráveis.']]},
+{n:'II',h:80,t:'Neuroanatomia Funcional',tags:'SNC · Tronco encefálico · Estruturas subcorticais · Córtex',why:'O mapa do sistema nervoso, para tudo o que vem depois',d:[
+['Organização e Aspectos Filogenéticos do SNC','Divisão do sistema nervoso central e periférico. Evolução do sistema nervoso nos vertebrados. Bases filogenéticas das principais estruturas encefálicas.'],
+['Tronco Encefálico e Diencéfalo','Estrutura e funções do bulbo, ponte, mesencéfalo e cerebelo. Tálamo como estação retransmissora e hipotálamo como centro regulador da homeostase.'],
+['Estruturas Subcorticais','Núcleos da base (putâmen, globo pálido, núcleo caudado) no controle motor e cognição. Sistema límbico (amígdala, hipocampo, giro do cíngulo) no processamento das emoções e da memória.'],
+['Córtex Cerebral e Conectividade','Organização citoarquitetural e funcional dos lobos cerebrais. Conectividade em larga escala, cognição corporificada, introdução à conectômica e perspectivas neurocientíficas contextualizadas.']]},
+{n:'III',h:60,t:'Bases Moleculares e Celulares do Comportamento',tags:'Genética · Bases celulares · Neurotransmissores · Epigenética',why:'Neurotransmissores, plasticidade e epigenética',d:[
+['Bases Genéticas e Hereditárias do Comportamento','Influência dos genes e da hereditariedade na formação do sistema nervoso e na modulação do comportamento. Introdução à genética comportamental.'],
+['Bases Celulares do Comportamento','Estrutura e função de neurônios e células da glia. Mecanismos de potenciais de membrana, geração e propagação do potencial de ação.'],
+['Bases Moleculares do Comportamento (Neurotransmissores e Hormônios)','Mecanismos moleculares da transmissão sináptica. Principais classes de neurotransmissores, receptores e vias de sinalização. Ação de hormônios no sistema nervoso e no comportamento.'],
+['Neuroplasticidade e Epigenética','Mecanismos celulares e moleculares da plasticidade sináptica de curto e longo prazo (LTP e LTD). Influência de fatores epigenéticos na modulação da expressão gênica e da função neural.']]},
+{n:'IV',h:60,t:'Neurociência do Afeto, da Motivação e Social',tags:'Emoções · Recompensa · Sono · Personalidade · Neurociência social',why:'Emoção, motivação, sono, personalidade e vida social',d:[
+['Neurociência do Afeto e das Emoções','Emoções básicas e complexas. Circuitos cortico-subcorticais nas respostas afetivas. Regulação emocional, eixo HPA, neurobiologia do medo, do prazer, temperamento e humor.'],
+['Sistemas de Recompensa, Motivação e Comportamento','Sistemas dopaminérgicos mesolímbico e mesocortical. Motivação, reforço, controle inibitório e comportamento impulsivo. Bases neurais dos comportamentos alimentares, sexuais e de adição.'],
+['Neurobiologia do Sono','Mecanismos neurobiológicos do sono e da vigília. Ritmos circadianos, arquitetura do sono e estágios. Relações entre sono, memória e plasticidade neural. Transtornos do sono e estratégias terapêuticas.'],
+['Bases Biológicas da Personalidade','Fundamentos biológicos da personalidade: genética, epigenética, neuroquímica e bases neuroanatômicas. Modelos neuropsicológicos (Big Five, temperamento-afeto). Implicações clínicas e sociais.'],
+['Neurociência Social e Interações Humanas','Bases neurais da cognição social, empatia, teoria da mente e neurônios-espelho. Comunicação não-verbal, linguagem e circuitos sociais do cérebro.'],
+['Interconexões Corpo-Cérebro, Consciência e Regulação','Comunicação cérebro-corpo pelos eixos neurofisiológicos (cérebro-intestino, cérebro-coração). Microbiota, VFC, ritmos circadianos. Estados de consciência, atenção plena e psiconeuroimunologia.']]},
+{n:'V',h:60,t:'Neurociência da Cognição',tags:'Percepção · Atenção · Memória · Linguagem · Funções executivas',why:'Atenção, memória, linguagem e funções executivas',d:[
+['Sistemas Sensoriais, Integração Perceptual e Corpo na Cognição','Codificação sensorial e organização cortical primária. Cognição corporificada, neurociência da dor, tato e interocepção. Desafios ao dualismo mente-cérebro.'],
+['Atenção, Consciência e Redes Neurais da Cognição','Redes neurais envolvidas na atenção. Correlatos neurais da consciência. Default mode network, rede executiva e rede de saliência. Dreaming, flow, meditação e mindwandering.'],
+['Memória, Aprendizagem e Linguagem','Múltiplas formas de memória e suas bases neurais. LTP, LTD e plasticidade sináptica. Amnésias e demências. Bases neurais da linguagem (Broca, Wernicke) e lateralização.'],
+['Funções Executivas, Criatividade e Metacognição','Controle inibitório, flexibilidade cognitiva, planejamento e memória de trabalho. Córtex pré-frontal, criatividade, insight e modelos de inteligência. Metacognição e autorregulação.']]},
+{n:'VI',h:20,t:'Neurodesenvolvimento e Envelhecimento',tags:'Desenvolvimento humano · Envelhecimento · Plasticidade tardia',why:'Do desenvolvimento infantil ao envelhecimento',d:[
+['Neurociência do Desenvolvimento Humano','Ontogênese do SNC, da embriogênese à maturação cortical. Neurogênese, migração, sinaptogênese, poda sináptica e mielinização. Janelas de desenvolvimento e plasticidade na infância e adolescência.'],
+['Neurociência do Envelhecimento e Plasticidade Tardia','Transformações do SNC ao longo do envelhecimento. Neuroplasticidade tardia, reserva cognitiva e estilos de vida protetores. Demências, neurodegeneração e intervenções cognitivas para envelhecimento saudável.']]},
+{n:'VII',h:40,t:'Neurobiologia dos Transtornos Mentais',tags:'Humor · Ansiedade · TOC · Psicoses · Neurodesenvolvimento · Sono',why:'Depressão, ansiedade, TOC, psicoses e neurodesenvolvimento',d:[
+['Fundamentos Neurobiológicos e Críticas à Psiquiatria Positivista','Bases neuroanatômicas e neuroquímicas de transtornos mentais. Diálogo com neurociência crítica, antipsiquiatria, abordagens biopsicossociais e problematização da medicalização.'],
+['Transtornos Depressivos e Bipolares','Neurobiologia dos transtornos de humor. Sistemas dopaminérgico, serotoninérgico e noradrenérgico. Circuitos de recompensa, estresse crônico, neuroplasticidade e inflamação.'],
+['Transtornos de Ansiedade e do Estresse','Bases neurobiológicas da ansiedade: amígdala, hipocampo, córtex pré-frontal e eixo HPA. Mecanismos de defesa, neuroplasticidade e memória emocional.'],
+['Transtornos Obsessivo-Compulsivos e Comportamentos Compulsivos','Bases neurobiológicas do TOC, dependência química e comportamentos compulsivos. Circuitos cortico-estriato-talâmicos, dopamina e mecanismos de reforço.'],
+['Transtornos Psicóticos','Alterações neurofuncionais da esquizofrenia e outros transtornos psicóticos. Desregulação dopaminérgica, hipóteses glutamatérgicas e perspectivas psicossociais e histórico-culturais.'],
+['Transtornos do Neurodesenvolvimento','Neurobiologia de TDAH, TEA, deficiência intelectual e transtornos de aprendizagem. Epigenética, genética e fatores ambientais. Abordagem crítica da medicalização infantil.'],
+['Transtornos Alimentares e do Sono','Bases neurobiológicas da anorexia, bulimia, TCAP e insônia. Hipotálamo, serotonina e mecanismos homeostáticos. Ciclos circadianos, melatonina e interações com afetos e trauma.']]},
+{n:'VIII',h:40,t:'Economia Comportamental',tags:'Heurísticas · Neuroeconomia · Nudges · Decisões morais',why:'Heurísticas, decisão e arquitetura de escolha',d:[
+['Fundamentos da Economia Comportamental','Introdução à Economia Comportamental. Crítica à hipótese do agente racional. Heurísticas e vieses sistemáticos. Prospect theory e comportamento de risco.'],
+['Neuroeconomia e Bases Neurais da Decisão','Interface entre neurociência, economia e psicologia. Estruturas neurais na tomada de decisão. Recompensa, emoção, dopamina, neuromarketing e tomada de risco.'],
+['Psicologia Cognitiva da Decisão e Autocontrole','Processamento dual (Sistema 1 e Sistema 2), enviesamentos, ilusão de controle. Autocontrole, impulsividade, gratificação adiada e falhas de planejamento.'],
+['Nudges, Arquitetura de Escolha e Políticas Públicas','Conceito de nudge e arquitetura de escolha. Paternalismo libertário. Design comportamental de políticas públicas. Aplicações em saúde, educação e finanças.'],
+['Decisões Morais, Justiça Social e Crítica da Racionalidade','Economia comportamental sob a lente da justiça distributiva, empatia e reciprocidade. Crítica à racionalidade utilitarista, descolonização epistêmica e diversidade cultural.']]}
+];
+var TOTAL=MODS.reduce(function(a,m){return a+m.h},0);
+
+/* Preços: preencha para exibir valores nos cartões. Vazio = remete ao checkout. */
+var PRECOS={anual:'',vitalicio:''};
+(function(){
+  var incl=['Todos os cursos gravados das trilhas Científica, Profissional e de Autodesenvolvimento, com certificações','Cursos futuros da formação, sem custo adicional','Aulas e encontros ao vivo pelo Google Meet','Materiais completos: artigos científicos, PDFs e slides das aulas','Comunidade exclusiva NeuroPrime e grupo de WhatsApp para dúvidas','Aplicativo para Android e iOS, com aulas online e offline'];
+  var html=incl.map(function(t){return '<li><svg class="ic"><use href="#i-check"/></svg><span>'+t+'</span></li>'}).join('');
+  document.querySelectorAll('.incl').forEach(function(u){u.innerHTML=html});
+  if(PRECOS.anual)$('priceA').innerHTML='<b>'+PRECOS.anual+'</b>Condições de pagamento no checkout.';
+  if(PRECOS.vitalicio)$('priceV').innerHTML='<b>'+PRECOS.vitalicio+'</b>Condições de pagamento no checkout.';
+})();
+
+/* ---------- GRADE ---------- */
+var selMod=0,query='';
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function hl(text){
+  if(!query)return esc(text);
+  var n=norm(text),i=n.indexOf(query);
+  if(i<0)return esc(text);
+  return esc(text.slice(0,i))+'<mark>'+esc(text.slice(i,i+query.length))+'</mark>'+hl2(text.slice(i+query.length));
+}
+function hl2(t){return hl(t)}
+function dMatch(d){return !query||norm(d[0]+' '+d[1]).indexOf(query)>-1}
+function mHits(m){return query?m.d.filter(dMatch).length:0}
+var openDisc=null;
+function renderGrade(){
+  var bar=$('hbar'),list=$('mlist'),panel=$('gpanel');
+  bar.innerHTML=MODS.map(function(m,i){
+    var hit=mHits(m)>0;
+    return '<button type="button" class="seg'+(i===selMod?' on':'')+(query&&!hit?' dim':'')+(hit?' hit':'')+'" style="flex:'+m.h+' 1 0" data-i="'+i+'" aria-label="Módulo '+m.n+', '+m.h+' horas" title="Módulo '+m.n+' · '+m.h+'h">'+m.n+'</button>';
+  }).join('');
+  list.innerHTML=MODS.map(function(m,i){
+    var c=mHits(m);
+    return '<button type="button" class="mbtn'+(i===selMod?' on':'')+(query&&!c?' dim':'')+'" data-i="'+i+'"><span class="n">'+m.n+'</span><span class="t">'+esc(m.t)+(query&&c?' <span class="pill">'+c+'</span>':'')+'</span><span class="h">'+m.h+'h</span></button>';
+  }).join('');
+  var m=MODS[selMod],ds=m.d.filter(dMatch);
+  var body=ds.length?ds.map(function(d,k){
+    var open=(query||openDisc===d[0])?' open':'';
+    return '<details class="disc"'+open+'><summary>'+hl(d[0])+'</summary><p>'+hl(d[1])+'</p></details>';
+  }).join(''):'<p class="empty">Nenhuma disciplina deste módulo menciona “'+esc($('busca').value)+'”. Os módulos com ponto verde na barra acima têm resultados.</p>';
+  panel.innerHTML='<p class="meta">Módulo '+m.n+' · '+m.h+' horas · '+m.d.length+' disciplinas</p><h3>'+esc(m.t)+'</h3><p class="topics">'+esc(m.tags)+'</p>'+body;
+}
+function pickModule(i){selMod=i;openDisc=null;renderGrade()}
+$('hbar').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b)pickModule(+b.dataset.i)});
+$('mlist').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b)pickModule(+b.dataset.i)});
+$('busca').addEventListener('input',function(){
+  query=norm(this.value.trim());
+  $('buscaX').style.display=query?'inline':'none';
+  if(query&&!mHits(MODS[selMod])){for(var i=0;i<MODS.length;i++){if(mHits(MODS[i])){selMod=i;break}}}
+  openDisc=null;renderGrade();
+});
+$('buscaX').addEventListener('click',function(){$('busca').value='';query='';this.style.display='none';renderGrade();$('busca').focus()});
+function openModule(i,name){
+  query='';$('busca').value='';$('buscaX').style.display='none';
+  selMod=i;openDisc=null;
+  if(name){var f=MODS[i].d.filter(function(d){return d[0].indexOf(name)>-1})[0];if(f)openDisc=f[0]}
+  renderGrade();
+  $('grade').scrollIntoView({behavior:reduce?'auto':'smooth'});
+}
+renderGrade();
+
+/* ---------- QUIZ + PLANEJADOR ---------- */
+var QS=[
+ {k:'perfil',q:'Onde você atua, ou quer atuar?',o:[['saude','Psicologia ou saúde'],['educ','Educação'],['gestao','Gestão e pessoas'],['estudo','Estou me formando ou estudo por interesse']]},
+ {k:'meta',q:'O que você mais quer levar para o dia a dia?',o:[['avaliar','Compreender melhor quadros clínicos e comportamento'],['ensinar','Ensinar e aprender de forma mais eficaz'],['decidir','Decidir e liderar com menos vieses'],['base','Construir uma base sólida, do zero']]},
+ {k:'horas',q:'Quantas horas por semana cabem na sua rotina?',o:[[2,'Cerca de 2 horas'],[4,'Cerca de 4 horas'],[7,'Cerca de 7 horas'],[10,'10 horas ou mais']]}
+];
+var PERFIL={saude:[1,6],educ:[4,5],gestao:[7,3],estudo:[0,1]};
+var META={avaliar:[6,3],ensinar:[4,5],decidir:[7,4],base:[0,1,2]};
+var PROF={saude:'o seu consultório',educ:'a sua sala de aula',gestao:'a sua empresa',estudo:'o seu posicionamento profissional'};
+var step=0,ans={};
+function recommend(){
+  var out=[];
+  function add(i){if(out.indexOf(i)<0&&out.length<3)out.push(i)}
+  var p=PERFIL[ans.perfil],g=META[ans.meta];
+  add(p[0]);add(g[0]);add(p[1]);if(g[1]!==undefined)add(g[1]);
+  [1,2,0,3].forEach(add);
+  return out;
+}
+function renderQuiz(){
+  var box=$('quiz');
+  if(step<QS.length){
+    var q=QS[step];
+    var dots=QS.map(function(_,i){return '<i class="'+(i<=step?'on':'')+'"></i>'}).join('');
+    box.innerHTML='<div class="q-meta"><span>Pergunta '+(step+1)+' de '+QS.length+'</span><span class="q-dots">'+dots+'</span></div><h3>'+q.q+'</h3><div class="opts">'+q.o.map(function(o){return '<button type="button" class="opt" data-v="'+o[0]+'"><span>'+o[1]+'</span><svg class="ic"><use href="#i-arrow"/></svg></button>'}).join('')+'</div>'+(step?'<button type="button" class="q-back" id="qBack">Voltar</button>':'');
+    return;
+  }
+  var rec=recommend(),H=rec.reduce(function(a,i){return a+MODS[i].h},0),h=+ans.horas;
+  var wk=Math.ceil(H/h);
+  var li=rec.map(function(i,k){var m=MODS[i];return '<li><b class="num">'+m.n+'</b><div><strong>'+esc(m.t)+(k===0?'<span class="pill">Comece por aqui</span>':'')+'</strong><small>'+m.h+'h · '+esc(m.why)+'</small></div><button type="button" class="linkbtn" data-open="'+i+'">Ver na grade</button></li>'}).join('');
+  box.innerHTML='<div class="q-meta"><span>Sugestão de caminho</span><span class="q-dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></div><h3>Três módulos para abrir a sua jornada</h3><ol class="res-list">'+li+'</ol><p class="res-note">Juntos, somam <b>'+H+'h</b>. Com cerca de <b>'+h+'h por semana</b>, são aproximadamente <b>'+wk+' semanas</b>.</p><p class="res-note">Depois da base, a Trilha Profissional ajuda a levar isso para '+PROF[ans.perfil]+'.</p><div class="res-act"><a class="btn dark" href="#acesso">Ver formas de acesso</a><button type="button" class="btn ghost" id="qAgain" style="color:var(--tx)">Refazer</button></div>';
+  setRitmo(h);
+}
+$('quiz').addEventListener('click',function(e){
+  var o=e.target.closest('.opt');
+  if(o){ans[QS[step].k]=QS[step].k==='horas'?+o.dataset.v:o.dataset.v;step++;renderQuiz();return}
+  if(e.target.id==='qBack'){step=Math.max(0,step-1);renderQuiz();return}
+  if(e.target.id==='qAgain'){step=0;ans={};renderQuiz();return}
+  var op=e.target.closest('[data-open]');
+  if(op)openModule(+op.dataset.open);
+});
+renderQuiz();
+
+function setRitmo(h){
+  var s=$('ritmo');s.value=h;
+  var weeks=TOTAL/h,months=weeks/4.345,fits=weeks<=52.18;
+  $('rH').textContent=h;
+  var mx=48;$('rFill').style.width=Math.min(100,months/mx*100)+'%';
+  var mTxt=months>=47.5?'mais de 4 anos':'cerca de '+Math.round(months)+' meses';
+  $('rMsg').innerHTML=fits?
+    'Com <b>'+h+'h por semana</b>, a Trilha Científica leva '+mTxt+'. Isso cabe em um ano de acesso.<small>Estimativa pela carga horária. As trilhas Profissional e de Autodesenvolvimento são adicionais.</small>':
+    'Com <b>'+h+'h por semana</b>, a Trilha Científica leva '+mTxt+', mais do que um ano. O acesso vitalício tira a pressão do calendário. Para terminar em 12 meses, seriam cerca de 7,3h por semana.<small>Estimativa pela carga horária. As trilhas Profissional e de Autodesenvolvimento são adicionais.</small>';
+  $('planA').classList.toggle('fit',fits);
+  $('planV').classList.toggle('fit',!fits);
+}
+$('ritmo').addEventListener('input',function(){setRitmo(+this.value)});
+setRitmo(4);
+
+/* ---------- LABORATORIO ---------- */
+var tabIds=['stroop','span','bb'];
+function showTab(id){
+  tabIds.forEach(function(t){
+    var on=t===id;
+    $('t-'+t).setAttribute('aria-selected',on);
+    $('p-'+t).hidden=!on;
+  });
+  stroopStop();spanStop();
+}
+tabIds.forEach(function(t){$('t-'+t).addEventListener('click',function(){showTab(t)})});
+
+/* Stroop */
+var SC=[['Vermelho','#FF6B5E'],['Azul','#5B9BFF'],['Verde','#46E08A'],['Amarelo','#FFD84A']];
+var sTrials=[],sI=0,sRun=false,sT0=0,sData=[],sTimer=0;
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function sBtns(on){document.querySelectorAll('#sAns button').forEach(function(b){b.disabled=!on})}
+function stroopStop(){sRun=false;clearTimeout(sTimer);sBtns(false)}
+function stroopStart(){
+  var tr=[];
+  for(var i=0;i<4;i++){var w=Math.floor(Math.random()*4);tr.push({w:w,c:w,cong:true})}
+  for(var j=0;j<4;j++){var w2=Math.floor(Math.random()*4),c2;do{c2=Math.floor(Math.random()*4)}while(c2===w2);tr.push({w:w2,c:c2,cong:false})}
+  sTrials=shuffle(tr);sI=0;sData=[];sRun=true;$('sRes').hidden=true;
+  stroopNext();
+}
+function stroopNext(){
+  if(sI>=sTrials.length){stroopEnd();return}
+  sBtns(false);
+  $('sStim').innerHTML='<div class="fix">+</div>';
+  sTimer=setTimeout(function(){
+    var t=sTrials[sI];
+    $('sStim').innerHTML='<div class="word" style="color:'+SC[t.c][1]+'">'+SC[t.w][0].toUpperCase()+'</div>';
+    sBtns(true);
+    requestAnimationFrame(function(){sT0=performance.now()});
+  },600+Math.random()*400);
+}
+function stroopAnswer(c){
+  if(!sRun)return;
+  var rt=performance.now()-sT0,t=sTrials[sI];
+  sData.push({cong:t.cong,rt:rt,ok:c===t.c});
+  sI++;stroopNext();
+}
+function mean(a){return a.length?a.reduce(function(x,y){return x+y},0)/a.length:null}
+function stroopEnd(){
+  sRun=false;sBtns(false);
+  var ok=sData.filter(function(d){return d.ok});
+  var a=mean(ok.filter(function(d){return d.cong}).map(function(d){return d.rt}));
+  var b=mean(ok.filter(function(d){return !d.cong}).map(function(d){return d.rt}));
+  var errs=sData.length-ok.length;
+  $('sStim').innerHTML='<div><p>Pronto. Veja abaixo como foi.</p><button class="btn gold" id="sStart" type="button">Repetir</button></div>';
+  var res=$('sRes');res.hidden=false;
+  if(a===null||b===null){res.innerHTML='<p>Houve erros demais para calcular a comparação. Tente de novo com calma: o objetivo é a cor da tinta.</p>';return}
+  var mx=Math.max(a,b),d=b-a;
+  var txt=d>0?'Responder com palavra e cor em conflito levou <b>'+Math.round(d)+' ms a mais</b>, em média. Esse custo costuma refletir controle inibitório: segurar a leitura automática para responder à cor.':'Desta vez você quase não sentiu diferença. Com poucas palavras o resultado varia bastante, e as tarefas completas usam muito mais ensaios.';
+  res.innerHTML='<div class="bars"><div class="bar"><span>Palavra e cor iguais</span><i style="width:'+(a/mx*100)+'%"></i><b>'+Math.round(a)+' ms</b></div><div class="bar"><span>Palavra e cor em conflito</span><i class="b2" style="width:'+(b/mx*100)+'%"></i><b>'+Math.round(b)+' ms</b></div></div><p>'+txt+(errs?' Erros: '+errs+'.':'')+'</p><button type="button" class="linkbtn" data-mod="4" data-name="Funções Executivas">Ver Funções Executivas na grade</button>';
+}
+$('p-stroop').addEventListener('click',function(e){
+  if(e.target.id==='sStart'){stroopStart();return}
+  var b=e.target.closest('#sAns button');if(b){stroopAnswer(+b.dataset.c);return}
+});
+document.addEventListener('keydown',function(e){
+  if(sRun&&e.key>='1'&&e.key<='4'&&!$('p-stroop').hidden&&document.activeElement.tagName!=='INPUT'){stroopAnswer(+e.key-1)}
+});
+
+/* Digit span */
+var dLvl=3,dSeq='',dTimers=[];
+function spanStop(){dTimers.forEach(clearTimeout);dTimers=[]}
+function spanRun(){
+  spanStop();
+  var s='',prev=-1;
+  for(var i=0;i<dLvl;i++){var n;do{n=Math.floor(Math.random()*10)}while(n===prev);s+=n;prev=n}
+  dSeq=s;$('dForm').hidden=true;$('dRes').hidden=true;
+  $('dStim').innerHTML='<div class="fix">'+dLvl+' dígitos</div>';
+  dTimers.push(setTimeout(function(){showDigit(0)},900));
+}
+function showDigit(i){
+  if(i>=dSeq.length){
+    $('dStim').innerHTML='<div><p>Agora digite a sequência na mesma ordem.</p></div>';
+    var f=$('dForm');f.hidden=false;$('dIn').value='';$('dIn').maxLength=dSeq.length;$('dIn').focus({preventScroll:true});return;
+  }
+  $('dStim').innerHTML='<div class="digits">'+dSeq[i]+'</div>';
+  dTimers.push(setTimeout(function(){$('dStim').innerHTML='<div class="digits" style="opacity:.15">·</div>';dTimers.push(setTimeout(function(){showDigit(i+1)},250))},800));
+}
+$('dStart').addEventListener('click',function(){dLvl=3;spanRun()});
+$('dForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=$('dIn').value.replace(/\D/g,'');
+  var res=$('dRes');
+  if(v===dSeq){
+    if(dLvl>=10){endSpan(10,true);return}
+    dLvl++;
+    $('dForm').hidden=true;
+    $('dStim').innerHTML='<div><p class="good" style="color:#7FE0B2">Certo. Próxima: '+dLvl+' dígitos.</p></div>';
+    dTimers.push(setTimeout(spanRun,900));
+  }else endSpan(dLvl-1,false);
+});
+function endSpan(n,top){
+  $('dForm').hidden=true;
+  $('dStim').innerHTML='<div><p>Era '+(top?'a última':dSeq.split('').join(' '))+'.</p><button class="btn gold" id="dAgain" type="button">Repetir</button></div>';
+  var res=$('dRes');res.hidden=false;
+  res.innerHTML='<p style="margin:0;color:var(--tx)">'+(n<3?'Você não chegou a 3 dígitos desta vez. Isso varia muito com cansaço e distração.':'Sua sequência mais longa foi de <b>'+n+' dígitos</b>.')+'</p><p>Em adultos, costuma ficar entre 5 e 9. Memória de trabalho muda com sono, estresse e atenção, por isso este não é um teste diagnóstico.</p><button type="button" class="linkbtn" data-mod="4" data-name="Funções Executivas">Ver Funções Executivas na grade</button>';
+}
+$('dStim').addEventListener('click',function(e){if(e.target.id==='dAgain'){dLvl=3;spanRun()}});
+
+/* Bastão e bola */
+$('bbOpts').addEventListener('click',function(e){
+  var b=e.target.closest('[data-v]');if(!b)return;
+  var v=+b.dataset.v,res=$('bbRes');res.hidden=false;
+  document.querySelectorAll('#bbOpts .opt').forEach(function(x){x.disabled=true;x.style.opacity=x===b?1:.45});
+  var msg;
+  if(v===5)msg='<p style="margin:0"><span class="good">Correto.</span> Com a bola a R$ 0,05, o bastão custa R$ 1,05, e a soma fecha R$ 1,10.</p>';
+  else if(v===10)msg='<p style="margin:0"><span class="warn">A resposta intuitiva.</span> É também a mais comum. Mas com a bola a R$ 0,10, o bastão custaria R$ 1,10 e a soma daria R$ 1,20. A bola custa R$ 0,05.</p>';
+  else msg='<p style="margin:0"><span class="warn">Não é essa.</span> O bastão custa a bola mais R$ 1,00. Com a bola a R$ 0,05, a soma fecha R$ 1,10.</p>';
+  res.innerHTML=msg+'<p>A resposta de R$ 0,10 vem rápida e sem esforço, o que a literatura chama de Sistema 1. Conferir a conta é trabalho do Sistema 2, mais lento e custoso. Entender quando confiar em cada um é tema de Psicologia Cognitiva da Decisão e Autocontrole.</p><button type="button" class="linkbtn" data-mod="7" data-name="Psicologia Cognitiva da Decisão">Ver na grade</button> <button type="button" class="linkbtn" id="bbAgain">Responder de novo</button>';
+});
+$('p-bb').addEventListener('click',function(e){
+  if(e.target.id==='bbAgain'){$('bbRes').hidden=true;document.querySelectorAll('#bbOpts .opt').forEach(function(x){x.disabled=false;x.style.opacity=1})}
+});
+document.querySelector('#laboratorio').addEventListener('click',function(e){
+  var b=e.target.closest('[data-mod]');if(b)openModule(+b.dataset.mod,b.dataset.name);
+});
+
+/* ---------- ATLAS 3D ---------- */
+var ATL=[
+ ['Atlas 3D do Encéfalo','Localizar','Estruturas em 3D no espaço MNI, com cortes axial, coronal e sagital e controle de opacidade. Cada estrutura tem ficha com funções, conexões, correlatos clínicos e referências.',['Núcleos dos nervos cranianos','Visita guiada, quiz e comparação de regiões'],1,'Estruturas Subcorticais','Ver Neuroanatomia na grade'],
+ ['Simulador de Redes Cerebrais','Conectar','As sete grandes redes de Yeo sobre a superfície cortical, em um modelo simplificado de recrutamento. Mostra como regiões trabalham em conjunto.',['Glossário, quiz e referências'],4,'Atenção, Consciência','Ver Redes Neurais na grade'],
+ ['Simulador de Neurotransmissores','Mapear a química','Sistemas de neurotransmissão, mapas de densidade relativa de receptores no córtex, informação clínica e de fármacos, domínios do RDoC.',['Laboratório de mecanismos','Desafios'],2,'Bases Moleculares','Ver Neurotransmissores na grade'],
+ ['Neurobiologia das Drogas','Perturbar','Alvos moleculares, cadeias de mecanismo, comparação lado a lado e curvas simuladas de tempo, com cenários guiados e evidências com links de DOI.',['Tronco encefálico e cerebelo em 3D'],3,'Sistemas de Recompensa','Ver Recompensa e adição na grade']
+];
+var atlSel=0;
+function renderAtl(){
+  $('atlTabs').innerHTML=ATL.map(function(a,i){return '<button type="button" role="tab" aria-selected="'+(i===atlSel)+'" data-i="'+i+'"><b>'+(i+1)+' · '+a[1].toUpperCase()+'</b>'+esc(a[0])+'</button>'}).join('');
+  var a=ATL[atlSel];
+  $('atlBody').innerHTML='<h3>'+esc(a[0])+'</h3><p>'+esc(a[2])+'</p><ul>'+a[3].map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><button type="button" class="linkbtn" data-mod="'+a[4]+'" data-name="'+esc(a[5])+'">'+esc(a[6])+'</button>';
+}
+$('atlTabs').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b){atlSel=+b.dataset.i;renderAtl()}});
+$('atlBody').addEventListener('click',function(e){var b=e.target.closest('[data-mod]');if(b)openModule(+b.dataset.mod,b.dataset.name)});
+renderAtl();
+
+/* ---------- COMO E ESTUDAR ---------- */
+var STEPS=[
+ ['Módulos e videoaulas','Videoaulas gravadas em 8 módulos progressivos. Cada disciplina vem com slides em PDF, leituras complementares e materiais didáticos exclusivos.',[['8','módulos'],['900+','páginas de material']]],
+ ['Materiais complementares','PDFs autorais, artigos científicos, estudos de caso e referências bibliográficas em ABNT enriquecem cada disciplina. Você interage com os professores por fórum e WhatsApp.',null],
+ ['Avaliações por módulo','Cada módulo termina com atividades individuais: questionários, estudos de caso ou ensaios críticos. Nota mínima de 7,0 para aprovação.',[['7,0','nota mínima'],['75%','frequência em atividades ao vivo, quando houver']]],
+ ['Aulas e mentorias ao vivo','Encontros síncronos periódicos com os professores, para aprofundar conteúdo, tirar dúvidas em tempo real e fazer networking. Os encontros ficam gravados para acesso posterior.',null]
+];
+var stepSel=0;
+function renderSteps(){
+  $('steps').innerHTML=STEPS.map(function(s,i){return '<button type="button" role="tab" class="stepb" aria-selected="'+(i===stepSel)+'" data-i="'+i+'"><span class="n">'+(i+1)+'</span><span>'+s[0]+'</span></button>'}).join('');
+  var s=STEPS[stepSel];
+  $('stepd').innerHTML='<h3>'+s[0]+'</h3><p>'+s[1]+'</p>'+(s[2]?'<div class="kpi">'+s[2].map(function(k){return '<div>'+k[0]+'<small>'+k[1]+'</small></div>'}).join('')+'</div>':'');
+}
+$('steps').addEventListener('click',function(e){var b=e.target.closest('[data-i]');if(b){stepSel=+b.dataset.i;renderSteps()}});
+renderSteps();
+
+/* ---------- HERO: NEURONIOS ---------- */
+(function(){
+  var cv=$('neuro');if(!cv||!cv.getContext)return;
+  var ctx=cv.getContext('2d'),W=0,H=0,dpr=1,segs=[],somas=[],paths=[],pulses=[],t0=0,base=null,growEnd=0,visible=true,raf=0,pending=0;
+  function mul(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function build(){
+    var R=mul(11);segs=[];somas=[];paths=[];pulses=[];base=null;
+    var P=W<760?[[.82,.22],[.9,.7],[.5,.86],[.22,.18]]:[[.64,.3],[.84,.18],[.9,.58],[.68,.82],[.5,.56]];
+    var L=Math.min(W*.085,H*.14);
+    P.forEach(function(p,k){
+      var sx=p[0]*W,sy=p[1]*H,n=4+Math.floor(R()*2);
+      somas.push({x:sx,y:sy,t:k*350});
+      for(var j=0;j<n;j++){grow(sx,sy,j/n*Math.PI*2+R()*.7,L*(.8+R()*.5),0,k*350+j*70,[])}
+    });
+    function grow(x,y,a,len,d,t,chain){
+      var x2=x+Math.cos(a)*len,y2=y+Math.sin(a)*len,dur=len*9;
+      var s={x1:x,y1:y,x2:x2,y2:y2,d:d,t:t,dur:dur,len:len};segs.push(s);
+      var c=chain.concat([s]);
+      if(d>=5||len<7){if(paths.length<60)paths.push(c);return}
+      var kids=d===0?2:(R()<.72?2:1);
+      for(var i=0;i<kids;i++){grow(x2,y2,a+(kids===1?(R()-.5)*.8:(i?1:-1)*(.3+R()*.45)),len*(.7+R()*.12),d+1,t+dur*.85,c)}
+    }
+    growEnd=0;segs.forEach(function(s){growEnd=Math.max(growEnd,s.t+s.dur)});
+    for(var i=0;i<7;i++)pulses.push(newPulse(R,true));
+  }
+  function newPulse(R,init){var p=paths[Math.floor((R||Math.random)()*paths.length)];var tot=p.reduce(function(a,s){return a+s.len},0);return{p:p,tot:tot,pos:-(Math.random()*tot*(init?3:1)),sp:55+Math.random()*50}}
+  function drawSegs(c,t){
+    c.lineCap='round';
+    segs.forEach(function(s){
+      var g=t===null?1:Math.max(0,Math.min(1,(t-s.t)/s.dur));if(g<=0)return;
+      c.strokeStyle='rgba(227,185,90,'+(0.8-s.d*0.11)+')';c.lineWidth=Math.max(.6,2.4-s.d*.38);
+      c.beginPath();c.moveTo(s.x1,s.y1);c.lineTo(s.x1+(s.x2-s.x1)*g,s.y1+(s.y2-s.y1)*g);c.stroke();
+    });
+    somas.forEach(function(s){
+      if(t!==null&&t<s.t)return;
+      c.fillStyle='#E3B95A';c.beginPath();c.arc(s.x,s.y,5.5,0,7);c.fill();
+      c.strokeStyle='rgba(227,185,90,.35)';c.lineWidth=1;c.beginPath();c.arc(s.x,s.y,10,0,7);c.stroke();
+    });
+  }
+  function bake(){
+    base=document.createElement('canvas');base.width=W*dpr;base.height=H*dpr;
+    var b=base.getContext('2d');b.setTransform(dpr,0,0,dpr,0,0);drawSegs(b,null);
+  }
+  function pos(p,d){
+    var acc=0;
+    for(var i=0;i<p.p.length;i++){var s=p.p[i];if(d<=acc+s.len){var f=(d-acc)/s.len;return[s.x1+(s.x2-s.x1)*f,s.y1+(s.y2-s.y1)*f]}acc+=s.len}
+    return null;
+  }
+  function frame(ts){
+    raf=0;if(!visible)return;
+    if(!t0)t0=ts;var t=ts-t0;
+    ctx.clearRect(0,0,W,H);
+    if(t<growEnd){drawSegs(ctx,t)}else{if(!base)bake();ctx.drawImage(base,0,0,W,H);
+      pulses.forEach(function(p,i){
+        p.pos+=p.sp/60;
+        if(p.pos>p.tot+20){pulses[i]=newPulse();return}
+        if(p.pos<0)return;
+        var q=pos(p,Math.min(p.pos,p.tot));if(!q)return;
+        var g=ctx.createRadialGradient(q[0],q[1],0,q[0],q[1],12);
+        g.addColorStop(0,'rgba(255,244,214,.95)');g.addColorStop(.35,'rgba(227,185,90,.5)');g.addColorStop(1,'rgba(227,185,90,0)');
+        ctx.fillStyle=g;ctx.beginPath();ctx.arc(q[0],q[1],12,0,7);ctx.fill();
+      });
+    }
+    raf=requestAnimationFrame(frame);
+  }
+  function resize(){
+    var r=cv.getBoundingClientRect();if(!r.width)return;
+    dpr=Math.min(window.devicePixelRatio||1,2);W=r.width;H=r.height;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    build();
+    if(reduce){ctx.clearRect(0,0,W,H);drawSegs(ctx,null);return}
+    t0=0;if(!raf&&visible)raf=requestAnimationFrame(frame);
+  }
+  var lastW=0;
+  window.addEventListener('resize',function(){clearTimeout(pending);pending=setTimeout(function(){if(Math.abs(cv.getBoundingClientRect().width-lastW)>2){lastW=cv.getBoundingClientRect().width;resize()}},200)});
+  if('IntersectionObserver' in window&&!reduce){new IntersectionObserver(function(en){visible=en[0].isIntersecting;if(visible&&!raf)raf=requestAnimationFrame(frame)}).observe(cv)}
+  lastW=cv.getBoundingClientRect().width;resize();
+})();
+})();
+</script>
+</body>
+</html>

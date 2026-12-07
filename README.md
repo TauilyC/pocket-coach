@@ -20,3 +20,9 @@ Ao publicar uma nova versão, troque o número de `CACHE` em `sw.js`.
 - O Mapa publica em `localStorage` (`rumo.handoff.v1`) **apenas as práticas que a pessoa escolheu** no plano. Sem escolhas, nada é publicado; "Apagar meus dados" remove a publicação.
 - A Bússola mostra essas práticas no Início; "Criar meta" abre o fluxo de meta já preenchido (pilar, medida e primeira prática). O controle do que já foi importado fica em `rumo.handoff.done`.
 - A página inicial sugere rever o mapa e a Roda da Vida entre 8 e 12 semanas depois da última avaliação, com opção de adiar (`rumo.snooze`) e de baixar um evento `.ics` para o calendário.
+
+## Página da Formação NeuroPrime
+
+A pasta `formacaoneuroprime/` é um site à parte (página de apresentação da formação), com `Dockerfile` e `nginx.conf` próprios. Ela **não** é copiada para o site do Rumo.
+
+Para publicar no Guara Cloud: crie um serviço novo chamado `formacaoneuroprime`, a partir deste repositório, com **diretório raiz** `/formacaoneuroprime`, método de build Dockerfile (`Dockerfile`) e porta 80. O rodapé da página liga ao Atlas 3D do Encéfalo e ao Rumo.
