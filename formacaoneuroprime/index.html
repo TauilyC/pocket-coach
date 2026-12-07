@@ -60,15 +60,15 @@ a{color:inherit}img,svg,canvas{max-width:100%}
 .brand{display:flex;align-items:center;gap:10px;font:500 1.2rem/1 var(--serif);text-decoration:none;white-space:nowrap}
 .brand svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.5}
 .brand sup{font-size:.6em;color:var(--gold)}
-.nav-links{display:flex;gap:22px;margin-left:auto;font-size:.92rem}
+.nav-links{display:flex;gap:18px;margin-left:auto;font-size:.9rem;white-space:nowrap}
 .nav-links a{text-decoration:none;color:#C5CFE3;padding:6px 0;border-bottom:1px solid transparent}
 .nav-links a:hover{color:#fff;border-color:var(--gold)}
-@media (max-width:980px){.nav-links{display:none}.nav .btn{margin-left:auto}}
+@media (max-width:1100px){.nav-links{display:none}.nav .btn{margin-left:auto}}
 @media (max-width:420px){.brand{font-size:1.05rem}.nav .btn{padding:10px 12px;font-size:.82rem}}
 </style>
 <nav class="nav" aria-label="Principal"><div class="wrap nav-in">
   <a class="brand" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="4"/><path d="M16 12V4M13 13L7 8M19 13l6-5M12 17l-8 3M20 17l8 3M14 19l-3 9M18 19l3 9"/></svg>Portal NeuroPrime<sup>®</sup></a>
-  <div class="nav-links"><a href="#caminho">Ponto de partida</a><a href="#laboratorio">Laboratório</a><a href="#presente">Atlas 3D grátis</a><a href="#grade">Grade</a><a href="#trilhas">Trilhas</a><a href="#docentes">Docentes</a><a href="#duvidas">Dúvidas</a></div>
+  <div class="nav-links"><a href="#caminho">Ponto de partida</a><a href="#laboratorio">Laboratório</a><a href="#presente">Atlas 3D grátis</a><a href="#ambientes">Ambientes</a><a href="#grade">Grade</a><a href="#trilhas">Trilhas</a><a href="#docentes">Docentes</a><a href="#duvidas">Dúvidas</a></div>
   <a class="btn sm gold" href="#acesso">Formas de acesso</a>
 </div></nav>
 
@@ -293,6 +293,47 @@ a{color:inherit}img,svg,canvas{max-width:100%}
   <div class="atl">
     <div class="atl-tabs" role="tablist" aria-label="Módulos do Atlas 3D" id="atlTabs"></div>
     <div class="atl-body" id="atlBody" role="tabpanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- AMBIENTES -->
+<style>
+.amb{background:var(--ink);color:#fff}
+.amb h2{color:#fff}
+.amb-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.amb-card{display:flex;flex-direction:column;gap:14px;padding:32px;border:1px solid rgba(255,255,255,.16);border-top:3px solid var(--gold);border-radius:2px;background:rgba(255,255,255,.04)}
+.amb-card .eyebrow{margin:0;color:var(--gold)}
+.amb-card h3{font-size:1.9rem;color:#fff}
+.amb-card p{color:#C5CFE3}
+.amb-card ul{margin:0;padding-left:18px;color:#C5CFE3;display:grid;gap:6px}
+.amb-card small{color:#8B99B7;line-height:1.5}
+.amb-card .btn{margin-top:auto;align-self:flex-start}
+@media (max-width:900px){.amb-grid{grid-template-columns:1fr}.amb-card{padding:26px}}
+</style>
+<section class="sec amb on-ink" id="ambientes"><div class="wrap">
+  <p class="eyebrow">Para ir além das aulas</p>
+  <h2>Mais dois ambientes para estudar, praticar e se conhecer.</h2>
+  <p class="lead">Além do Atlas 3D, o Portal NeuroPrime indica outros espaços interativos. Eles ficam em sites próprios, e você pode explorá-los quando quiser, no seu ritmo.</p>
+  <div class="amb-grid">
+    <article class="amb-card">
+      <span class="eyebrow">Autoconhecimento e autodesenvolvimento</span>
+      <h3>Rumo</h3>
+      <p>Um espaço para entender como você pensa, sente e se relaciona, e transformar o que importa em metas pequenas, com base em referências científicas.</p>
+      <ul>
+        <li><b>Mapa:</b> perfil de traços, relações e enfrentamento do estresse.</li>
+        <li><b>Bússola:</b> Roda da Vida, metas, tarefas e humor.</li>
+        <li><b>Laboratório:</b> Big Five, DSM-5, AMPD, HiTOP e RDoC lado a lado.</li>
+      </ul>
+      <small>Seus dados ficam só no seu aparelho. Não é diagnóstico nem substitui acompanhamento profissional.</small>
+      <a class="btn gold" href="https://pocket-coach-daedca-pocket-coach.guaracloud.com/" target="_blank" rel="noopener">Conhecer o Rumo <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </article>
+    <article class="amb-card">
+      <span class="eyebrow">Estatística</span>
+      <h3>Laboratório de Estatística</h3>
+      <p>Um ambiente interativo para estudar Estatística na prática, direto no navegador.</p>
+      <small>Abre em um site à parte.</small>
+      <a class="btn gold" href="https://laboratorio-de-estatistica-159053-laboratorio-estatistica.guaracloud.com/" target="_blank" rel="noopener">Abrir o Laboratório de Estatística <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </article>
   </div>
 </div></section>
 
@@ -544,7 +585,7 @@ input[type=range]{width:100%;accent-color:var(--goldd);height:32px;margin:0}
     <div><div class="brand" style="display:flex">Portal NeuroPrime<sup style="color:var(--gold);font-size:.6em">®</sup></div><p>Formação em Neurociências do Comportamento e da Cognição. Realizada pelo Instituto You, área de Ciências Humanas e Biológicas.</p></div>
     <div><h4>Navegar</h4><a href="#caminho">Ponto de partida</a><a href="#laboratorio">Laboratório</a><a href="#grade">Grade curricular</a><a href="#acesso">Formas de acesso</a></div>
     <div><h4>Contato</h4><a href="https://portalneuroprime.com.br/formacaoneuroprime/" target="_blank" rel="noopener">portalneuroprime.com.br</a><a href="https://www.instagram.com/tauilytaunay" target="_blank" rel="noopener">@tauilytaunay</a><a href="https://www.instagram.com/ygoreloy" target="_blank" rel="noopener">@ygoreloy</a></div>
-    <div><h4>Conheça também</h4><a href="https://www.atlas3dbrain.com.br/" target="_blank" rel="noopener">Atlas 3D do Encéfalo</a><a href="https://pocket-coach-daedca-pocket-coach.guaracloud.com/" target="_blank" rel="noopener">Rumo: autoconhecimento e autodesenvolvimento</a></div>
+    <div><h4>Conheça também</h4><a href="https://www.atlas3dbrain.com.br/" target="_blank" rel="noopener">Atlas 3D do Encéfalo</a><a href="https://pocket-coach-daedca-pocket-coach.guaracloud.com/" target="_blank" rel="noopener">Rumo: autoconhecimento e autodesenvolvimento</a><a href="https://laboratorio-de-estatistica-159053-laboratorio-estatistica.guaracloud.com/" target="_blank" rel="noopener">Laboratório de Estatística</a></div>
   </div>
   <small>Instituto You · CNPJ 27.764.700/0001-09. Curso livre de atualização profissional, com certificação própria do Portal NeuroPrime®. O conteúdo é educacional e não substitui avaliação ou acompanhamento por profissional de saúde. As microaulas deste site são demonstrações didáticas, não testes diagnósticos.</small>
 </div></footer>
